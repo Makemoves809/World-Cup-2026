@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T04:52:07.751Z",
+  "updatedAt": "2026-12-09T18:37:42.349Z",
   "results": {
     "cl-aek-las": [
       1,
@@ -3826,6 +3826,15 @@
       "type": "REGULAR"
     },
     {
+      "matchId": "cl-slb-sha",
+      "team": "sha",
+      "scorer": "Alisson Santana",
+      "assist": null,
+      "minute": 4,
+      "extra": null,
+      "type": "REGULAR"
+    },
+    {
       "matchId": "cl-slb-stu",
       "team": "stu",
       "scorer": "Deniz Undav",
@@ -4374,19 +4383,32 @@
     {
       "clubId": "com",
       "position": 4,
-      "played": 5,
+      "played": 6,
       "won": 4,
-      "drawn": 0,
+      "drawn": 1,
       "lost": 1,
       "gf": 20,
       "ga": 6,
       "gd": 14,
-      "points": 12,
+      "points": 13,
+      "form": null
+    },
+    {
+      "clubId": "bet",
+      "position": 5,
+      "played": 6,
+      "won": 4,
+      "drawn": 1,
+      "lost": 1,
+      "gf": 10,
+      "ga": 6,
+      "gd": 4,
+      "points": 13,
       "form": null
     },
     {
       "clubId": "liv",
-      "position": 5,
+      "position": 6,
       "played": 5,
       "won": 4,
       "drawn": 0,
@@ -4394,19 +4416,6 @@
       "gf": 17,
       "ga": 10,
       "gd": 7,
-      "points": 12,
-      "form": null
-    },
-    {
-      "clubId": "bet",
-      "position": 6,
-      "played": 5,
-      "won": 4,
-      "drawn": 0,
-      "lost": 1,
-      "gf": 10,
-      "ga": 6,
-      "gd": 4,
       "points": 12,
       "form": null
     },
@@ -4593,8 +4602,21 @@
       "form": null
     },
     {
-      "clubId": "vik",
+      "clubId": "sha",
       "position": 21,
+      "played": 6,
+      "won": 2,
+      "drawn": 1,
+      "lost": 3,
+      "gf": 5,
+      "ga": 5,
+      "gd": 0,
+      "points": 7,
+      "form": null
+    },
+    {
+      "clubId": "vik",
+      "position": 22,
       "played": 6,
       "won": 2,
       "drawn": 1,
@@ -4607,7 +4629,7 @@
     },
     {
       "clubId": "nap",
-      "position": 22,
+      "position": 23,
       "played": 6,
       "won": 2,
       "drawn": 1,
@@ -4620,7 +4642,7 @@
     },
     {
       "clubId": "rbl",
-      "position": 23,
+      "position": 24,
       "played": 6,
       "won": 2,
       "drawn": 1,
@@ -4633,7 +4655,7 @@
     },
     {
       "clubId": "bod",
-      "position": 24,
+      "position": 25,
       "played": 5,
       "won": 2,
       "drawn": 1,
@@ -4646,7 +4668,7 @@
     },
     {
       "clubId": "rom",
-      "position": 25,
+      "position": 26,
       "played": 6,
       "won": 1,
       "drawn": 3,
@@ -4659,7 +4681,7 @@
     },
     {
       "clubId": "las",
-      "position": 26,
+      "position": 27,
       "played": 5,
       "won": 2,
       "drawn": 0,
@@ -4672,7 +4694,7 @@
     },
     {
       "clubId": "por",
-      "position": 27,
+      "position": 28,
       "played": 5,
       "won": 2,
       "drawn": 0,
@@ -4681,19 +4703,6 @@
       "ga": 7,
       "gd": 0,
       "points": 6,
-      "form": null
-    },
-    {
-      "clubId": "sha",
-      "position": 28,
-      "played": 5,
-      "won": 1,
-      "drawn": 1,
-      "lost": 3,
-      "gf": 4,
-      "ga": 5,
-      "gd": -1,
-      "points": 4,
       "form": null
     },
     {
@@ -4790,13 +4799,13 @@
     {
       "clubId": "slb",
       "position": 36,
-      "played": 5,
+      "played": 6,
       "won": 0,
       "drawn": 0,
-      "lost": 5,
+      "lost": 6,
       "gf": 1,
-      "ga": 19,
-      "gd": -18,
+      "ga": 20,
+      "gd": -19,
       "points": 0,
       "form": null
     }
