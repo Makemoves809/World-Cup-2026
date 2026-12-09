@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T20:18:22.600Z",
+  "updatedAt": "2026-12-09T04:52:07.751Z",
   "results": {
     "cl-aek-las": [
       1,
@@ -368,6 +368,34 @@
     "cl-vik-fey": [
       3,
       2
+    ],
+    "cl-bar-mci": [
+      2,
+      1
+    ],
+    "cl-avl-psg": [
+      1,
+      1
+    ],
+    "cl-bay-sla": [
+      3,
+      5
+    ],
+    "cl-nap-clb": [
+      2,
+      1
+    ],
+    "cl-rom-spo": [
+      0,
+      0
+    ],
+    "cl-mun-rbl": [
+      1,
+      1
+    ],
+    "cl-aek-gal": [
+      3,
+      3
     ]
   },
   "fixtures": {
@@ -950,45 +978,63 @@
   },
   "koResults": [],
   "liveKo": [],
-  "liveScores": {
-    "cl-bar-mci": {
-      "home": 0,
-      "away": 0,
-      "minute": null
-    },
-    "cl-avl-psg": {
-      "home": 0,
-      "away": 0,
-      "minute": null
-    },
-    "cl-bay-sla": {
-      "home": 1,
-      "away": 0,
-      "minute": null
-    },
-    "cl-nap-clb": {
-      "home": 1,
-      "away": 0,
-      "minute": null
-    },
-    "cl-rom-spo": {
-      "home": 0,
-      "away": 0,
-      "minute": null
-    },
-    "cl-mun-rbl": {
-      "home": 0,
-      "away": 0,
-      "minute": null
-    },
-    "cl-aek-gal": {
-      "home": 0,
-      "away": 0,
-      "minute": null
-    }
-  },
+  "liveScores": {},
   "attendance": {},
   "goals": [
+    {
+      "matchId": "cl-aek-gal",
+      "team": "aek",
+      "scorer": "Luka Jovic",
+      "assist": null,
+      "minute": 25,
+      "extra": null,
+      "type": "PENALTY"
+    },
+    {
+      "matchId": "cl-aek-gal",
+      "team": "gal",
+      "scorer": "Lucas Torreira",
+      "assist": null,
+      "minute": 41,
+      "extra": null,
+      "type": "REGULAR"
+    },
+    {
+      "matchId": "cl-aek-gal",
+      "team": "gal",
+      "scorer": "Baris Alper Yilmaz",
+      "assist": null,
+      "minute": 49,
+      "extra": null,
+      "type": "REGULAR"
+    },
+    {
+      "matchId": "cl-aek-gal",
+      "team": "aek",
+      "scorer": "Zini",
+      "assist": null,
+      "minute": 66,
+      "extra": null,
+      "type": "REGULAR"
+    },
+    {
+      "matchId": "cl-aek-gal",
+      "team": "gal",
+      "scorer": "Baris Alper Yilmaz",
+      "assist": null,
+      "minute": 69,
+      "extra": null,
+      "type": "REGULAR"
+    },
+    {
+      "matchId": "cl-aek-gal",
+      "team": "aek",
+      "scorer": "Zini",
+      "assist": null,
+      "minute": 90,
+      "extra": null,
+      "type": "REGULAR"
+    },
     {
       "matchId": "cl-aek-las",
       "team": "aek",
@@ -1197,6 +1243,24 @@
       "type": "REGULAR"
     },
     {
+      "matchId": "cl-avl-psg",
+      "team": "avl",
+      "scorer": "Leon Goretzka",
+      "assist": null,
+      "minute": 35,
+      "extra": null,
+      "type": "REGULAR"
+    },
+    {
+      "matchId": "cl-avl-psg",
+      "team": "psg",
+      "scorer": "Willian Pacho",
+      "assist": null,
+      "minute": 88,
+      "extra": null,
+      "type": "REGULAR"
+    },
+    {
       "matchId": "cl-avl-vik",
       "team": "avl",
       "scorer": "Ross Barkley",
@@ -1314,6 +1378,33 @@
       "type": "REGULAR"
     },
     {
+      "matchId": "cl-bar-mci",
+      "team": "bar",
+      "scorer": "Fermín López",
+      "assist": null,
+      "minute": 34,
+      "extra": null,
+      "type": "REGULAR"
+    },
+    {
+      "matchId": "cl-bar-mci",
+      "team": "mci",
+      "scorer": "Erling Haaland",
+      "assist": null,
+      "minute": 73,
+      "extra": null,
+      "type": "REGULAR"
+    },
+    {
+      "matchId": "cl-bar-mci",
+      "team": "bar",
+      "scorer": "Raphinha",
+      "assist": null,
+      "minute": 78,
+      "extra": null,
+      "type": "REGULAR"
+    },
+    {
       "matchId": "cl-bay-ars",
       "team": "ars",
       "scorer": "Eberechi Eze",
@@ -1400,6 +1491,69 @@
       "scorer": "Hiroki Ito",
       "assist": null,
       "minute": 5,
+      "extra": null,
+      "type": "REGULAR"
+    },
+    {
+      "matchId": "cl-bay-sla",
+      "team": "sla",
+      "scorer": "David Jurásek",
+      "assist": null,
+      "minute": 19,
+      "extra": null,
+      "type": "REGULAR"
+    },
+    {
+      "matchId": "cl-bay-sla",
+      "team": "sla",
+      "scorer": "Oskar Kubiak",
+      "assist": null,
+      "minute": 40,
+      "extra": null,
+      "type": "REGULAR"
+    },
+    {
+      "matchId": "cl-bay-sla",
+      "team": "sla",
+      "scorer": "David Jurásek",
+      "assist": null,
+      "minute": 45,
+      "extra": null,
+      "type": "REGULAR"
+    },
+    {
+      "matchId": "cl-bay-sla",
+      "team": "bay",
+      "scorer": "Lennart Karl",
+      "assist": null,
+      "minute": 49,
+      "extra": null,
+      "type": "REGULAR"
+    },
+    {
+      "matchId": "cl-bay-sla",
+      "team": "sla",
+      "scorer": "Oskar Kubiak",
+      "assist": null,
+      "minute": 64,
+      "extra": null,
+      "type": "REGULAR"
+    },
+    {
+      "matchId": "cl-bay-sla",
+      "team": "bay",
+      "scorer": "Michael Olise",
+      "assist": null,
+      "minute": 76,
+      "extra": null,
+      "type": "REGULAR"
+    },
+    {
+      "matchId": "cl-bay-sla",
+      "team": "sla",
+      "scorer": "Mubarak Suleiman",
+      "assist": null,
+      "minute": 78,
       "extra": null,
       "type": "REGULAR"
     },
@@ -2664,6 +2818,24 @@
       "type": "REGULAR"
     },
     {
+      "matchId": "cl-mun-rbl",
+      "team": "mun",
+      "scorer": "Mason Mount",
+      "assist": null,
+      "minute": 33,
+      "extra": null,
+      "type": "REGULAR"
+    },
+    {
+      "matchId": "cl-mun-rbl",
+      "team": "rbl",
+      "scorer": "Ridle Baku",
+      "assist": null,
+      "minute": 63,
+      "extra": null,
+      "type": "REGULAR"
+    },
+    {
       "matchId": "cl-mun-rom",
       "team": "rom",
       "scorer": "Matìas Soulè",
@@ -2824,6 +2996,24 @@
       "minute": 10,
       "extra": null,
       "type": "REGULAR"
+    },
+    {
+      "matchId": "cl-nap-clb",
+      "team": "clb",
+      "scorer": "Nicolo Tresoldi",
+      "assist": null,
+      "minute": 36,
+      "extra": null,
+      "type": "REGULAR"
+    },
+    {
+      "matchId": "cl-nap-clb",
+      "team": "nap",
+      "scorer": "Kevin De Bruyne",
+      "assist": null,
+      "minute": 81,
+      "extra": null,
+      "type": "PENALTY"
     },
     {
       "matchId": "cl-por-mci",
@@ -4143,8 +4333,21 @@
   },
   "standings": [
     {
-      "clubId": "rma",
+      "clubId": "bar",
       "position": 1,
+      "played": 6,
+      "won": 5,
+      "drawn": 0,
+      "lost": 1,
+      "gf": 20,
+      "ga": 8,
+      "gd": 12,
+      "points": 15,
+      "form": null
+    },
+    {
+      "clubId": "rma",
+      "position": 2,
       "played": 5,
       "won": 5,
       "drawn": 0,
@@ -4157,28 +4360,15 @@
     },
     {
       "clubId": "psg",
-      "position": 2,
+      "position": 3,
       "played": 6,
       "won": 4,
       "drawn": 2,
       "lost": 0,
-      "gf": 22,
-      "ga": 7,
+      "gf": 23,
+      "ga": 8,
       "gd": 15,
       "points": 14,
-      "form": null
-    },
-    {
-      "clubId": "bar",
-      "position": 3,
-      "played": 6,
-      "won": 4,
-      "drawn": 1,
-      "lost": 1,
-      "gf": 18,
-      "ga": 7,
-      "gd": 11,
-      "points": 13,
       "form": null
     },
     {
@@ -4221,34 +4411,8 @@
       "form": null
     },
     {
-      "clubId": "bay",
-      "position": 7,
-      "played": 6,
-      "won": 3,
-      "drawn": 2,
-      "lost": 1,
-      "gf": 14,
-      "ga": 7,
-      "gd": 7,
-      "points": 11,
-      "form": null
-    },
-    {
-      "clubId": "mci",
-      "position": 8,
-      "played": 6,
-      "won": 3,
-      "drawn": 2,
-      "lost": 1,
-      "gf": 14,
-      "ga": 9,
-      "gd": 5,
-      "points": 11,
-      "form": null
-    },
-    {
       "clubId": "ars",
-      "position": 9,
+      "position": 7,
       "played": 5,
       "won": 3,
       "drawn": 2,
@@ -4261,7 +4425,7 @@
     },
     {
       "clubId": "spo",
-      "position": 10,
+      "position": 8,
       "played": 6,
       "won": 3,
       "drawn": 2,
@@ -4274,20 +4438,33 @@
     },
     {
       "clubId": "avl",
-      "position": 11,
+      "position": 9,
       "played": 6,
       "won": 3,
       "drawn": 1,
       "lost": 2,
-      "gf": 12,
-      "ga": 7,
+      "gf": 13,
+      "ga": 8,
       "gd": 5,
       "points": 10,
       "form": null
     },
     {
+      "clubId": "mci",
+      "position": 10,
+      "played": 6,
+      "won": 3,
+      "drawn": 1,
+      "lost": 2,
+      "gf": 15,
+      "ga": 11,
+      "gd": 4,
+      "points": 10,
+      "form": null
+    },
+    {
       "clubId": "dor",
-      "position": 12,
+      "position": 11,
       "played": 5,
       "won": 3,
       "drawn": 1,
@@ -4299,34 +4476,21 @@
       "form": null
     },
     {
-      "clubId": "clb",
-      "position": 13,
-      "played": 6,
-      "won": 3,
-      "drawn": 1,
-      "lost": 2,
-      "gf": 11,
-      "ga": 10,
-      "gd": 1,
-      "points": 10,
-      "form": null
-    },
-    {
       "clubId": "gal",
-      "position": 14,
+      "position": 12,
       "played": 6,
       "won": 3,
       "drawn": 1,
       "lost": 2,
-      "gf": 9,
-      "ga": 9,
+      "gf": 12,
+      "ga": 12,
       "gd": 0,
       "points": 10,
       "form": null
     },
     {
       "clubId": "int",
-      "position": 15,
+      "position": 13,
       "played": 5,
       "won": 3,
       "drawn": 0,
@@ -4338,8 +4502,21 @@
       "form": null
     },
     {
+      "clubId": "clb",
+      "position": 14,
+      "played": 6,
+      "won": 3,
+      "drawn": 0,
+      "lost": 3,
+      "gf": 12,
+      "ga": 12,
+      "gd": 0,
+      "points": 9,
+      "form": null
+    },
+    {
       "clubId": "vil",
-      "position": 16,
+      "position": 15,
       "played": 6,
       "won": 3,
       "drawn": 0,
@@ -4351,14 +4528,27 @@
       "form": null
     },
     {
+      "clubId": "bay",
+      "position": 16,
+      "played": 6,
+      "won": 2,
+      "drawn": 2,
+      "lost": 2,
+      "gf": 16,
+      "ga": 12,
+      "gd": 4,
+      "points": 8,
+      "form": null
+    },
+    {
       "clubId": "mun",
       "position": 17,
       "played": 6,
       "won": 2,
       "drawn": 2,
       "lost": 2,
-      "gf": 10,
-      "ga": 10,
+      "gf": 11,
+      "ga": 11,
       "gd": 0,
       "points": 8,
       "form": null
@@ -4416,21 +4606,34 @@
       "form": null
     },
     {
-      "clubId": "rbl",
+      "clubId": "nap",
       "position": 22,
       "played": 6,
       "won": 2,
       "drawn": 1,
       "lost": 3,
-      "gf": 8,
-      "ga": 12,
+      "gf": 10,
+      "ga": 14,
+      "gd": -4,
+      "points": 7,
+      "form": null
+    },
+    {
+      "clubId": "rbl",
+      "position": 23,
+      "played": 6,
+      "won": 2,
+      "drawn": 1,
+      "lost": 3,
+      "gf": 9,
+      "ga": 13,
       "gd": -4,
       "points": 7,
       "form": null
     },
     {
       "clubId": "bod",
-      "position": 23,
+      "position": 24,
       "played": 5,
       "won": 2,
       "drawn": 1,
@@ -4443,7 +4646,7 @@
     },
     {
       "clubId": "rom",
-      "position": 24,
+      "position": 25,
       "played": 6,
       "won": 1,
       "drawn": 3,
@@ -4456,7 +4659,7 @@
     },
     {
       "clubId": "las",
-      "position": 25,
+      "position": 26,
       "played": 5,
       "won": 2,
       "drawn": 0,
@@ -4469,7 +4672,7 @@
     },
     {
       "clubId": "por",
-      "position": 26,
+      "position": 27,
       "played": 5,
       "won": 2,
       "drawn": 0,
@@ -4478,19 +4681,6 @@
       "ga": 7,
       "gd": 0,
       "points": 6,
-      "form": null
-    },
-    {
-      "clubId": "nap",
-      "position": 27,
-      "played": 6,
-      "won": 1,
-      "drawn": 2,
-      "lost": 3,
-      "gf": 8,
-      "ga": 13,
-      "gd": -5,
-      "points": 5,
       "form": null
     },
     {
@@ -4507,8 +4697,21 @@
       "form": null
     },
     {
-      "clubId": "lil",
+      "clubId": "sla",
       "position": 29,
+      "played": 6,
+      "won": 1,
+      "drawn": 1,
+      "lost": 4,
+      "gf": 10,
+      "ga": 13,
+      "gd": -3,
+      "points": 4,
+      "form": null
+    },
+    {
+      "clubId": "lil",
+      "position": 30,
       "played": 5,
       "won": 1,
       "drawn": 1,
@@ -4521,7 +4724,7 @@
     },
     {
       "clubId": "psv",
-      "position": 30,
+      "position": 31,
       "played": 5,
       "won": 1,
       "drawn": 1,
@@ -4534,20 +4737,20 @@
     },
     {
       "clubId": "aek",
-      "position": 31,
+      "position": 32,
       "played": 6,
       "won": 1,
       "drawn": 1,
       "lost": 4,
-      "gf": 5,
-      "ga": 12,
+      "gf": 8,
+      "ga": 15,
       "gd": -7,
       "points": 4,
       "form": null
     },
     {
       "clubId": "fey",
-      "position": 32,
+      "position": 33,
       "played": 6,
       "won": 1,
       "drawn": 0,
@@ -4560,7 +4763,7 @@
     },
     {
       "clubId": "sab",
-      "position": 33,
+      "position": 34,
       "played": 6,
       "won": 1,
       "drawn": 0,
@@ -4573,7 +4776,7 @@
     },
     {
       "clubId": "len",
-      "position": 34,
+      "position": 35,
       "played": 5,
       "won": 1,
       "drawn": 0,
@@ -4582,19 +4785,6 @@
       "ga": 19,
       "gd": -14,
       "points": 3,
-      "form": null
-    },
-    {
-      "clubId": "sla",
-      "position": 35,
-      "played": 6,
-      "won": 0,
-      "drawn": 1,
-      "lost": 5,
-      "gf": 5,
-      "ga": 11,
-      "gd": -6,
-      "points": 1,
       "form": null
     },
     {
@@ -4613,12 +4803,30 @@
   ],
   "scorers": [
     {
+      "name": "Nicolo Tresoldi",
+      "clubId": "clb",
+      "goals": 6,
+      "assists": null,
+      "penalties": 2,
+      "nationality": "Italy",
+      "position": "Offence"
+    },
+    {
       "name": "Kylian Mbappé",
       "clubId": "rma",
       "goals": 6,
       "assists": 2,
       "penalties": null,
       "nationality": "France",
+      "position": "Offence"
+    },
+    {
+      "name": "Erling Haaland",
+      "clubId": "mci",
+      "goals": 6,
+      "assists": null,
+      "penalties": null,
+      "nationality": "Norway",
       "position": "Offence"
     },
     {
@@ -4640,21 +4848,12 @@
       "position": "Offence"
     },
     {
-      "name": "Nicolo Tresoldi",
-      "clubId": "clb",
-      "goals": 5,
-      "assists": null,
-      "penalties": 2,
-      "nationality": "Italy",
-      "position": "Offence"
-    },
-    {
-      "name": "Erling Haaland",
-      "clubId": "mci",
+      "name": "Raphinha",
+      "clubId": "bar",
       "goals": 5,
       "assists": null,
       "penalties": null,
-      "nationality": "Norway",
+      "nationality": "Brazil",
       "position": "Offence"
     },
     {
@@ -4673,15 +4872,6 @@
       "assists": null,
       "penalties": 1,
       "nationality": "Guinea",
-      "position": "Offence"
-    },
-    {
-      "name": "Raphinha",
-      "clubId": "bar",
-      "goals": 4,
-      "assists": null,
-      "penalties": null,
-      "nationality": "Brazil",
       "position": "Offence"
     },
     {
@@ -4733,7 +4923,7 @@
       "name": "Aleksey Batrakov",
       "clubId": "gal",
       "goals": 4,
-      "assists": null,
+      "assists": 2,
       "penalties": null,
       "nationality": "Russia",
       "position": "Midfield"
@@ -4790,6 +4980,15 @@
       "assists": null,
       "penalties": null,
       "nationality": "Spain",
+      "position": "Offence"
+    },
+    {
+      "name": "Michael Olise",
+      "clubId": "bay",
+      "goals": 3,
+      "assists": 1,
+      "penalties": null,
+      "nationality": "France",
       "position": "Offence"
     },
     {
@@ -5007,15 +5206,6 @@
       "penalties": null,
       "nationality": "Canada",
       "position": "Defence"
-    },
-    {
-      "name": "Michael Olise",
-      "clubId": "bay",
-      "goals": 2,
-      "assists": 1,
-      "penalties": null,
-      "nationality": "France",
-      "position": "Offence"
     },
     {
       "name": "Martin Baturina",
