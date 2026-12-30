@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T07:54:07.658Z",
+  "updatedAt": "2026-12-30T14:41:50.515Z",
   "results": {
     "cl-aek-las": [
       1,
@@ -4876,6 +4876,19 @@
       "form": null
     },
     {
+      "clubId": "stu",
+      "position": 22,
+      "played": 6,
+      "won": 2,
+      "drawn": 1,
+      "lost": 3,
+      "gf": 7,
+      "ga": 7,
+      "gd": 0,
+      "points": 7,
+      "form": null
+    },
+    {
       "clubId": "las",
       "position": 22,
       "played": 6,
@@ -4884,19 +4897,6 @@
       "lost": 3,
       "gf": 12,
       "ga": 12,
-      "gd": 0,
-      "points": 7,
-      "form": null
-    },
-    {
-      "clubId": "stu",
-      "position": 23,
-      "played": 6,
-      "won": 2,
-      "drawn": 1,
-      "lost": 3,
-      "gf": 7,
-      "ga": 7,
       "gd": 0,
       "points": 7,
       "form": null
@@ -4915,6 +4915,19 @@
       "form": null
     },
     {
+      "clubId": "rbl",
+      "position": 25,
+      "played": 6,
+      "won": 2,
+      "drawn": 1,
+      "lost": 3,
+      "gf": 9,
+      "ga": 13,
+      "gd": -4,
+      "points": 7,
+      "form": null
+    },
+    {
       "clubId": "nap",
       "position": 25,
       "played": 6,
@@ -4928,21 +4941,8 @@
       "form": null
     },
     {
-      "clubId": "rbl",
-      "position": 26,
-      "played": 6,
-      "won": 2,
-      "drawn": 1,
-      "lost": 3,
-      "gf": 9,
-      "ga": 13,
-      "gd": -4,
-      "points": 7,
-      "form": null
-    },
-    {
       "clubId": "lil",
-      "position": 27,
+      "position": 25,
       "played": 6,
       "won": 2,
       "drawn": 1,
